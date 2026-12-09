@@ -11,6 +11,14 @@
  */
 window.PUBLICATIONS = [
   {
+    tag: "INFOCOM · CCF-A",
+    year: "2027",
+    title: "Anchor-Conditioned Data Enrichment for Label-Efficient On-Device Model Adaptation",
+    authors: "Haihan Zhang, Jiaming Wang, Weijun Wang, Chen Gong, Enze Yu, Sujin Hou, Yu Qiu, Xiaoming Fu",
+    venue: "IEEE Conference on Computer Communications (INFOCOM), 2027",
+    link: ""
+  },
+  {
     tag: "ICWS · CCF-B",
     year: "2026",
     title: "Self-Evolving Neural Systems for Heterogeneous Mobile Devices",
